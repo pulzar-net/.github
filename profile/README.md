@@ -50,6 +50,7 @@ Host stacks in Rust, each with a standalone bridge to MQTT and Home Assistant.
 | [**zigbee-codec-catalog**](https://github.com/pulzar-net/zigbee-codec-catalog) | Every zigbee-herdsman-converters definition as a standalone codec, one release per upstream version. [Docs](https://oss.pulzr.net/zigbee-codec-catalog/) |
 | [**zwave-config-catalog**](https://github.com/pulzar-net/zwave-config-catalog) | Z-Wave JS's device configuration lookup as one script for any JavaScript engine. |
 | [**codec-test**](https://github.com/pulzar-net/codec-test) | Run LoRaWAN payload codecs the way ChirpStack and The Things Stack do, against their test vectors. |
+| [**community-ip-codecs**](https://github.com/pulzar-net/community-ip-codecs) | The index of community codecs for IP devices on a gateway's LAN: plugs, lights, cameras, each from its author's repository. |
 | [**oui**](https://github.com/pulzar-net/oui) | MAC address vendor lookup as small static files, rebuilt weekly from the IEEE registries. |
 
 ### Build on Pulzr
